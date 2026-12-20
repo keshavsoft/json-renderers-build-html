@@ -23,22 +23,32 @@
         <p class="text-muted mb-4">Pick a version to launch <strong>Raka</strong> (declarative definitions selector) and send the selected recipe to <strong>Poka</strong> (compiled HTML5 string output) over <code>BroadcastChannel</code>.</p>
 
         <div class="row g-3">
-            <div class="col-md-6">
+            <div class="col-md-4">
                 <a href="./v1/raka/" class="card text-decoration-none text-dark h-100 shadow-sm">
                     <div class="card-body">
                         <span class="badge bg-secondary mb-2">v1</span>
-                        <h2 class="h5">Monaco v1 (Raka → Poka)</h2>
-                        <p class="small text-muted mb-0">Initial dual-window setup loading <code>definitions.json</code> at entry point with top bar, editor footers, and basic Poka viewer.</p>
+                        <h2 class="h5">Monaco v1</h2>
+                        <p class="small text-muted mb-0">Initial dual-window setup with top bar, editor footers, and basic Poka viewer.</p>
                     </div>
                 </a>
             </div>
 
-            <div class="col-md-6">
-                <a href="./v2/raka/" class="card text-decoration-none text-dark h-100 shadow-sm border-success">
+            <div class="col-md-4">
+                <a href="./v2/raka/" class="card text-decoration-none text-dark h-100 shadow-sm">
                     <div class="card-body">
-                        <span class="badge bg-success mb-2">v2 · Latest</span>
-                        <h2 class="h5 text-success">Monaco v2 (Modular Poka)</h2>
-                        <p class="small text-muted mb-0">Story-driven Poka refactored into <code>editors/</code>, <code>broadcast/listenRaka.js</code>, <code>addListeners/actions.js</code>, and <code>bindings.json</code>.</p>
+                        <span class="badge bg-secondary mb-2">v2</span>
+                        <h2 class="h5">Monaco v2</h2>
+                        <p class="small text-muted mb-0">Story-driven Poka refactored into <code>editors/</code>, <code>broadcast/listenRaka.js</code>, <code>actions.js</code>, and <code>bindings.json</code>.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <a href="./v3/raka/" class="card text-decoration-none text-dark h-100 shadow-sm border-success">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">v3 · Latest</span>
+                        <h2 class="h5 text-success">Monaco v3 (Steps)</h2>
+                        <p class="small text-muted mb-0">Editable <code>raka</code> data (<code>columns</code>, <code>data</code>, <code>items</code>) + dynamic <strong>Base (0) / Step 1..N</strong> buttons calling <code>runInstructions.steps</code> directly.</p>
                     </div>
                 </a>
             </div>

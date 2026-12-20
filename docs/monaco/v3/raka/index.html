@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>json-renderers-build-html · v3 Raka (Progressive Steps)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./styles/index.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="bg-dark text-white px-3 py-2 d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center gap-2">
+            <a href="../../" class="btn btn-outline-light btn-sm">← Menu</a>
+            <span class="fw-semibold">json-renderers-build-html · Raka</span>
+            <span class="badge bg-success">v3 · steps</span>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+            <a href="../poka/" target="jab-build-html-poka-v3" class="btn btn-outline-light btn-sm">Open Poka ↗</a>
+        </div>
+    </header>
+
+    <main class="workspace">
+        <section class="pane">
+            <div class="pane-controls">
+                <div class="row g-2 align-items-center mb-2">
+                    <div class="col-auto"><label for="mainKeySelectId" class="col-form-label col-form-label-sm">Main</label></div>
+                    <div class="col"><select id="mainKeySelectId" class="form-select form-select-sm"></select></div>
+                    <div class="col-auto"><label for="subKeySelectId" class="col-form-label col-form-label-sm">Sub</label></div>
+                    <div class="col"><select id="subKeySelectId" class="form-select form-select-sm"></select></div>
+                </div>
+                <div class="small text-secondary">Data JSON (<code>raka</code>: <code>columns</code>, <code>data</code>, <code>items</code>)</div>
+            </div>
+            <div id="dataEditorId" class="editor-host" aria-label="Raka Data JSON Editor"></div>
+            <footer class="pane-footer">
+                <span>sample raka data</span>
+                <span id="leftFooterMetaId">columns · data · items</span>
+            </footer>
+        </section>
+
+        <section class="pane pane-last">
+            <div class="pane-controls">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <strong id="selectedDefTitleId" class="small">table - simple</strong>
+                    <span id="selectedDefMetaId" class="small text-secondary">0 instructions</span>
+                </div>
+                <div id="stepButtonsBarId" class="d-flex flex-wrap gap-2" aria-label="Progressive step buttons"></div>
+            </div>
+            <div id="defEditorId" class="editor-host" aria-label="Selected Definition JSON Editor"></div>
+            <footer class="pane-footer">
+                <span id="rightFooterBaseId">baseFromSpec: -</span>
+                <span id="rightFooterStatusId">Click any step button above</span>
+            </footer>
+        </section>
+    </main>
+
+    <footer class="bottom-footer">
+        <span id="statusId">Loading definitions &amp; base specs…</span>
+        <span id="formFooterUrlId" class="text-truncate"></span>
+    </footer>
+
+    <script>
+        window.require = {
+            paths: { vs: "https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs" }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js"></script>
+    <script type="module" src="https://keshavsoft.github.io/json-renderers-run-instructions-steps/dist/v20/min.js"></script>
+    <script type="module" src="https://keshavsoft.github.io/json-to-html-zero/dist/min.js"></script>
+    <script type="module" src="./js/index.js"></script>
+</body>
+
+</html>

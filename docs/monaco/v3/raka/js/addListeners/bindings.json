@@ -1,0 +1,17 @@
+[
+  {
+    "event": "change",
+    "selector": "#mainKeySelectId",
+    "action": "selectMainKeyAction"
+  },
+  {
+    "event": "change",
+    "selector": "#subKeySelectId",
+    "action": "selectSubKeyAction"
+  },
+  {
+    "event": "click",
+    "selector": ".step-run-btn",
+    "action": "runStepAction"
+  }
+]

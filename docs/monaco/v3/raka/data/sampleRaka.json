@@ -1,0 +1,15 @@
+{
+  "columns": [
+    { "columnName": "itemName", "label": "Item Name", "width": "45%" },
+    { "columnName": "category", "label": "Category", "width": "35%" },
+    { "columnName": "unit", "label": "Unit", "width": "20%" }
+  ],
+  "data": [
+    { "itemName": "Bolt 0.09mm", "category": "Fasteners", "unit": "pcs" },
+    { "itemName": "Copper Wire", "category": "Electrical", "unit": "kgs" }
+  ],
+  "items": [
+    { "id": "nav-items", "href": "#items", "label": "Item Name", "class": "bi bi-table fs-4 d-block mx-auto mb-1" },
+    { "id": "nav-category", "href": "#category", "label": "Category", "class": "bi bi-file-bar-graph fs-4 d-block mx-auto mb-1" }
+  ]
+}
