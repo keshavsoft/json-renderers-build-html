@@ -13,7 +13,16 @@
 </head>
 
 <body>
-    <main class="container-fluid p-3 d-flex flex-column vh-100">
+    <header class="bg-dark text-white px-3 py-2 d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center gap-2">
+            <a href="../../../" class="btn btn-outline-light btn-sm">← Docs</a>
+            <span class="fw-semibold">json-renderers-build-html · Raka</span>
+            <span class="badge bg-success">v1</span>
+        </div>
+        <button id="buildHtmlBtnId" class="btn btn-success btn-sm" type="button">Build HTML ↗</button>
+    </header>
+
+    <main class="container-fluid p-3 d-flex flex-column" style="height: calc(100vh - 48px);">
         <div class="row g-3 flex-grow-1 min-h-0">
             <div class="col-6 d-flex min-h-0">
                 <div class="editor-card">
@@ -51,6 +60,10 @@
                     </div>
                     <div id="definitionsEditor" class="editor-host definitions-editor-host"
                         aria-label="Definitions JSON editor"></div>
+                    <div id="leftFooterId" class="px-2 py-1 border-top bg-light small text-secondary d-flex justify-content-between gap-2">
+                        <span id="leftFooterUrlId" class="text-truncate">definitions.json</span>
+                        <span id="leftFooterMetaId" class="text-nowrap">0 main keys</span>
+                    </div>
                 </div>
             </div>
             <div class="col-6 d-flex min-h-0">
@@ -70,13 +83,17 @@
                             aria-label="Instruction type links"></div>
                     </div>
                     <div id="columnsEditorId" class="editor-host" aria-label="Data JSON editor"></div>
+                    <div id="rightFooterId" class="px-2 py-1 border-top bg-light small text-secondary d-flex justify-content-between">
+                        <span id="rightFooterTitleId">selected definition</span>
+                        <span id="rightFooterMetaId">Ready</span>
+                    </div>
                 </div>
             </div>
         </div>
 
         <footer class="d-flex flex-wrap justify-content-between gap-2 mt-3">
             <span id="status" class="small text-secondary" role="status">Starting Monaco…</span>
-            <span class="small text-secondary">Monaco is loaded once; each editor has its own instance and model.</span>
+            <span id="formFooterUrlId" class="small text-secondary"></span>
         </footer>
     </main>
 
