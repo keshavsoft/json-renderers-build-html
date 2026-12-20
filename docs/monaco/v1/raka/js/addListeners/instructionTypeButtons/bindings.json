@@ -1,0 +1,12 @@
+[
+  {
+    "targetId": "showSubKeysButtonId",
+    "event": "click",
+    "action": "clearInstructionTypeButtons"
+  },
+  {
+    "targetId": "showDefinitionsButtonId",
+    "event": "click",
+    "action": "renderInstructionTypeButtons"
+  }
+]

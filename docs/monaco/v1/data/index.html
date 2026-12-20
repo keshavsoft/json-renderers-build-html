@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Monaco Editor Base · V4</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link href="./styles/index.css" rel="stylesheet">
+</head>
+
+<body>
+    <main class="container-fluid p-3">
+        <div class="row">
+            <div class="col-6">
+                <div class="editor-card">
+                    <div class="editor-controls">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="row g-3 align-items-center">
+                                    <div class="col-auto">
+                                        <label for="mainKeySelect" class="col-form-label">Main keys</label>
+                                    </div>
+                                    <div class="col-auto">
+                                        <select id="mainKeySelect" class="form-select"
+                                            aria-label="Choose a main definition key">
+                                            <option value="">Choose a key…</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-auto">
+                                        <button id="showSubKeysButtonId" class="btn btn-primary btn-sm"
+                                            type="button">show
+                                            sub
+                                            keys</button>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="col-12">
+
+                                <div class="row g-3 align-items-center">
+                                    <div class="col-auto">
+                                        <label for="subKeySelect" class="col-form-label">sub keys</label>
+                                    </div>
+                                    <div class="col-auto">
+                                        <select id="subKeySelect" class="form-select"
+                                            aria-label="Choose a main definition key">
+                                            <option value="">Choose a key…</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-auto">
+                                        <button id="showDefinitionsButtonId" class="btn btn-primary btn-sm"
+                                            type="button">show
+                                            definition</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div id="definitionsEditor" class="editor-host definitions-editor-host"
+                        aria-label="Definitions JSON editor"></div>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="editor-card">
+                    <div class="editor-heading">
+                        <span>columns</span>
+                        <span class="text-secondary small">json</span>
+                    </div>
+                    <div id="columnsEditorId" class="editor-host" aria-label="Data JSON editor"></div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="d-flex flex-wrap justify-content-between gap-2 mt-3">
+            <span id="status" class="small text-secondary" role="status">Starting Monaco…</span>
+            <span class="small text-secondary">Monaco is loaded once; each editor has its own instance and model.</span>
+        </footer>
+    </main>
+
+    <script>
+        window.require = {
+            paths: {
+                vs: 'https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs'
+            }
+        };
+        window.MonacoEnvironment = {
+            getWorkerUrl: function () {
+                const workerMain = 'https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/base/worker/workerMain.js';
+                const workerSource = "self.MonacoEnvironment = { baseUrl: 'https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/' }; importScripts('" + workerMain + "');";
+                return 'data:text/javascript;charset=utf-8,' + encodeURIComponent(workerSource);
+            }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js"></script>
+
+    <script type="module"
+        src="https://keshavsoft.github.io/json-renderers-build-from-instructions/dist/v3/min.js"></script>
+
+    <script type="module" src="https://keshavsoft.github.io/dom-primitive-bindings/dist/v9/min.js"></script>
+
+    <script type="module" src="https://keshavsoft.github.io/json-renderers-build-simple/dist/v2/min.js"></script>
+
+    <script type="module" src="./js/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+html,
+body {
+    height: 100%;
+    background: #f5f7fb;
+}
+
+.min-h-0 {
+    min-height: 0;
+}
+
+.editor-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    border: 1px solid #dce2ea;
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0 8px 24px rgb(31 45 61 / 6%);
+}
+
+.editor-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 54px;
+    padding: 0.65rem 1rem;
+    border-bottom: 1px solid #e7ebf0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.editor-heading .btn {
+    padding: 0.25rem 0.65rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+
+.instruction-type-bar {
+    padding: 0.55rem 1rem;
+    border-bottom: 1px solid #edf0f4;
+    background: #fbfcfe;
+}
+
+.instruction-type-bar:has(#instructionTypeButtonsId:empty) {
+    display: none;
+}
+
+.instruction-type-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.5rem;
+    line-height: 1.2;
+}
+
+.instruction-type-badge {
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.1rem 0.35rem;
+    border-radius: 999px;
+    background: rgb(13 110 253 / 10%);
+}
+
+.instruction-type-btn.is-multi .instruction-type-badge {
+    background: rgb(111 66 193 / 12%);
+}
+
+.editor-subtitle {
+    display: block;
+    margin-top: 0.15rem;
+    color: #748094;
+    font-size: 0.75rem;
+    font-weight: 400;
+}
+
+.editor-badge {
+    padding: 0.25rem 0.55rem;
+    border: 1px solid #e3eaf5;
+    border-radius: 999px;
+    background: #f5f8fd;
+    color: #61718a;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.editor-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #edf0f4;
+    background: #fbfcfe;
+}
+
+.editor-controls label {
+    flex: 0 0 auto;
+    color: #566276;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.editor-controls .form-select {
+    width: 100%;
+    max-width: none;
+    border-color: #d7deea;
+    border-radius: 0.55rem;
+    box-shadow: none;
+}
+
+.editor-controls .form-select:focus {
+    border-color: #8bb5ff;
+    box-shadow: 0 0 0 0.2rem rgb(13 110 253 / 12%);
+}
+
+.editor-host {
+    flex: 1 1 auto;
+    width: 100%;
+    min-height: 0;
+}
+
+.definitions-editor-host {
+    min-height: 0;
+}
+
+@media (max-width: 575.98px) {
+    .editor-controls {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0.35rem;
+    }
+}
