@@ -23,6 +23,7 @@
     "url": "https://github.com/keshavsoft/json-renderers-build-html/issues"
   },
   "scripts": {
+    "build": "npx @keshavsoft/build-cli",
     "sample:navbar": "node samples/v1/navBar/run.js"
   },
   "keywords": [
