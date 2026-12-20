@@ -1,0 +1,20 @@
+[
+  {
+    "id": "nav-items",
+    "href": "#items",
+    "label": "Item Name",
+    "class": "bi bi-table fs-4 d-block mx-auto mb-1"
+  },
+  {
+    "id": "nav-category",
+    "href": "#category",
+    "label": "Category",
+    "class": "bi bi-file-bar-graph fs-4 d-block mx-auto mb-1"
+  },
+  {
+    "id": "nav-unit",
+    "href": "#unit",
+    "label": "Base Unit",
+    "class": "bi bi-box fs-4 d-block mx-auto mb-1"
+  }
+]

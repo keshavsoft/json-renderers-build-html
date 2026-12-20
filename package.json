@@ -1,0 +1,33 @@
+{
+  "name": "json-renderers-build-html",
+  "version": "1.1.1",
+  "description": "Headless component HTML string builder for json-renderers: compiles definitions via json-renderers-run-instructions into static HTML5 strings via json-to-html-zero.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./v1": "./src/v1/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "sample:navbar": "node samples/v1/navBar/run.js"
+  },
+  "keywords": [
+    "json-renderers-build-html",
+    "json-to-html-zero",
+    "static-html",
+    "declarative-ui",
+    "headless",
+    "keshavsoft"
+  ],
+  "author": "KeshavSoft",
+  "license": "MIT",
+  "dependencies": {
+    "json-renderers-run-instructions": "file:../json-renderers-run-instructions",
+    "json-to-html-zero": "file:../json-to-html-zero"
+  }
+}
